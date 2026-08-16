@@ -8,7 +8,6 @@
         <parameter name="testDataPath" value="src/main/resources/test-data/flight-reservation/passenger-1.json"/>
 
         <classes>
-        <classes>
             <class name="com.tests.flightreservationtests.FlightReservationTest" />
         </classes>
 
